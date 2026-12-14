@@ -1,8 +1,11 @@
 return {
-    'lewis6991/gitsigns.nvim',
-    config = function()
-        require('gitsigns').setup({
-            current_line_blame = true
-        })
-    end
+	"lewis6991/gitsigns.nvim",
+	config = function()
+		local gitsigns = require("gitsigns")
+		gitsigns.setup({
+			current_line_blame = true,
+		})
+		vim.keymap.set("n", "<leader>gp", gitsigns.preview_hunk)
+		vim.keymap.set("n", "<leader>gd", gitsigns.diffthis)
+	end,
 }
