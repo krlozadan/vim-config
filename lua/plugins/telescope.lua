@@ -13,9 +13,9 @@ return {
             vim.keymap.set('n', '<leader>fb', builtin.buffers, { desc = 'Telescope buffers' })
             vim.keymap.set('n', '<leader>fh', builtin.help_tags, { desc = 'Telescope help tags' })
             vim.keymap.set('n', '<leader>fj', builtin.current_buffer_fuzzy_find, { desc = 'Telescope find in current file' })
-            vim.keymap.set('n', '<leader>so', builtin.lsp_document_symbols)
-            vim.keymap.set('n', '<leader>sr', builtin.lsp_references)
-            vim.keymap.set('n', '<leader>si', builtin.lsp_implementations, { desc = 'LSP - Show Implementations' })
+            vim.keymap.set('n', '<leader>fo', builtin.lsp_document_symbols)
+            vim.keymap.set('n', '<leader>fr', builtin.lsp_references)
+            vim.keymap.set('n', '<leader>fi', builtin.lsp_implementations, { desc = 'LSP - Show Implementations' })
         end
     },
     {
