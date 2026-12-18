@@ -8,6 +8,6 @@ return {
 		require("blink.cmp").build():pwait()
 	end,
 	opts = {
-		fuzzy = { implementation = "lua" },
+		fuzzy = { implementation = "rust" },
 	},
 }
