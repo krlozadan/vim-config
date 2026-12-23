@@ -5,7 +5,5 @@ return {
 		gitsigns.setup({
 			current_line_blame = true,
 		})
-		vim.keymap.set("n", "<leader>gp", gitsigns.preview_hunk)
-		vim.keymap.set("n", "<leader>gd", gitsigns.diffthis)
 	end,
 }
