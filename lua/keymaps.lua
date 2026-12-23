@@ -23,6 +23,8 @@ map("<leader>gs", "<cmd>Neotree toggle action=focus source=git_status position=f
 local gitsigns = require("gitsigns")
 map("<leader>gp", gitsigns.preview_hunk, "Preview hunk")
 map("<leader>gd", gitsigns.diffthis, "Diff this file")
+map("<leader>gg", "<cmd>Gitsigns<cr>", "Gitsigns actions")
+map("<leader>gl", "<cmd>Gitsigns blame_line full=true<cr>", "Blame line (full)")
 
 -- Find (Telescope)
 local builtin = require("telescope.builtin")
