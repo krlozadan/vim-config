@@ -8,8 +8,5 @@ return {
         "nvim-tree/nvim-web-devicons",
     },
     lazy = false,
-    config = function()
-        vim.keymap.set('n', '|', ':Neotree toggle action=focus source=filesystem position=left<cr>', { desc = 'Neotree toggle file explorer' })
-        vim.keymap.set('n', '<leader>gs', ':Neotree toggle action=focus source=git_status position=float<cr>', { desc = 'Neotree toggle git status window' })
-    end
+    opts = {},
 }
